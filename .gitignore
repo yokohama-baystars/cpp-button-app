@@ -1,0 +1,16 @@
+# 実行可能ファイル
+*.exe
+*.out
+
+# オブジェクトファイル
+*.o
+*.obj
+
+# Visual Studio
+*.vcxproj
+*.vcxproj.filters
+*.sln
+.vs/
+
+# その他
+*.log
